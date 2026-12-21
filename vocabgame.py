@@ -177,7 +177,7 @@ ans8 = st.text_input(
     value=st.session_state.ans8_val,
 )
 ans9 = st.text_input(
-    "ข้อ 9: Use to eat in the morning `a_ocad_o`. 🥑",
+    "ข้อ 9: Use to eat in the morning `a_ocad_`. 🥑",
     value=st.session_state.ans9_val,
 )
 ans10 = st.text_input(
