@@ -195,7 +195,7 @@ st.session_state.ans6_val = ans6
 st.session_state.ans7_val = ans7
 st.session_state.ans8_val = ans8
 st.session_state.ans9_val = ans9
-st.session_state.ans10_val = and10
+st.session_state.ans10_val = ans10
 
 # ✏️ [พื้นที่สำหรับนักเรียน]: เพิ่มข้อ 3, 4 ตรงนี้
 
